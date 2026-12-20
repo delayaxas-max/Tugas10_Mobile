@@ -41,14 +41,13 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAdl9JKRJFQOT2c1yWjAPwl6ueFI_eYDm4',
-    appId: '1:620439446846:web:7f1147baa58eefeeae386f',
-    messagingSenderId: '620439446846',
-    projectId: 'mobile-8-3cb80',
-    authDomain: 'mobile-8-3cb80.firebaseapp.com',
-    storageBucket: 'mobile-8-3cb80.firebasestorage.app',
+    apiKey: 'AIzaSyD_rOjh441mYNBw7e-J-6qHxs4IAZL_8v0',
+    appId: '1:1099110883262:web:f370ab404ec1a959b2a3ef',
+    messagingSenderId: '1099110883262',
+    projectId: 'mobile-8-ef57b',
+    authDomain: 'mobile-8-ef57b.firebaseapp.com',
+    storageBucket: 'mobile-8-ef57b.firebasestorage.app',
   );
-
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyCRJHPfKm-Sw4ORXpr79sgTv33G2WcfucI',
     appId: '1:620439446846:android:f57e424b9948f179ae386f',
@@ -74,11 +73,11 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCHHDic_NNojYCFx48vnINwcFlQQLs2TCs',
-    appId: '1:84817150467:web:ecd725d7b8e6b1856c8436',
-    messagingSenderId: '84817150467',
-    projectId: 'myproject-9a185',
-    authDomain: 'myproject-9a185.firebaseapp.com',
-    storageBucket: 'myproject-9a185.firebasestorage.app',
+    apiKey: 'AIzaSyD_rOjh441mYNBw7e-J-6qHxs4IAZL_8v0',
+    appId: '1:1099110883262:web:17c0685ab4069cdfb2a3ef',
+    messagingSenderId: '1099110883262',
+    projectId: 'mobile-8-ef57b',
+    authDomain: 'mobile-8-ef57b.firebaseapp.com',
+    storageBucket: 'mobile-8-ef57b.firebasestorage.app',
   );
 }
